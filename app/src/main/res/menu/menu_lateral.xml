@@ -1,0 +1,27 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_usuarios"
+        android:title="Ver Usuarios"/>
+
+    <item
+        android:id="@+id/nav_estudiantes"
+        android:title="Ver Estudiantes"/>
+
+    <item
+        android:id="@+id/nav_cursos"
+        android:title="Ver Cursos"/>
+
+    <item
+        android:id="@+id/nav_notas"
+        android:title="Ver Notas"/>
+
+    <item
+        android:id="@+id/nav_horarios"
+        android:title="Ver Horarios"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Cerrar Sesión"/>
+
+</menu>

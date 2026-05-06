@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Proyecto_Gestion_Estudiantes</string>
+    <string-array name="roles_usuario">
+        <item>Profesor</item>
+        <item>Administrador</item>
+        <item>Estudiante</item>
+    </string-array>
+</resources>
